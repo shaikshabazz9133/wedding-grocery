@@ -1,0 +1,19 @@
+{
+  "name": "పెళ్లి వంట సరుకులు - Wedding Grocery Manager",
+  "short_name": "Wedding Grocery",
+  "description": "Telugu-first grocery list manager for wedding cooks",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdf2f4",
+  "theme_color": "#7c2d3a",
+  "lang": "te",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
